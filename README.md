@@ -2,7 +2,7 @@
 
 Aligning strategy and execution your business can depend on.
 
-Systems administrator, DevOps engineer, database administrator and developer in Edmonton, Alberta. I run IT for a group of companies with offices and field crews across Edmonton, British Columbia and Saskatchewan: the networks, the Microsoft 365 tenants, the servers and the internal applications they rely on every day. Alongside that I take consulting and contract work. You deal with the person who designs the system, builds it, deploys it, and gets the call when it breaks.
+Systems administrator, DevOps engineer, database administrator and developer in Edmonton, Alberta. I run IT for a group of companies with offices and field crews across Edmonton and British Columbia: the networks, the Microsoft 365 tenants, the servers and the internal applications they rely on every day. Alongside that I take consulting and contract work. You deal with the person who designs the system, builds it, deploys it, and gets the call when it breaks.
 
 I like the unglamorous half of IT. Backups that have been restored, not just taken. Scheduled jobs with a line saying what they do and why they exist. One login per person. A written answer to "what stops if this goes down". Most of the outages I have cleaned up came from skipping one of those, not from the technology.
 
